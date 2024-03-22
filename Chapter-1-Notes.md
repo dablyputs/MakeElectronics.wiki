@@ -1,4 +1,8 @@
 ## Ohm's Law
+V = Voltage
+I = Amperage
+R = Resistance 
+
 volts = amps × ohms
 voltage = current × resistance
 V = I x R
