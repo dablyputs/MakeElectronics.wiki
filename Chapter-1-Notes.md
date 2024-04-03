@@ -1,4 +1,4 @@
-## Ohm's Law
+### Ohm's Law
 V = Voltage\
 I = Amperage\
 R = Resistance 
@@ -18,7 +18,6 @@ ohms = volts / amps
 &nbsp;&nbsp;&nbsp;&nbsp; - Two batteries in series increases the voltage\
 &nbsp;&nbsp;&nbsp;&nbsp; - Two batteries in parallel will increase the time work is performed
 * Resistance = Size of the hole in the tank
-
 
 * Wattage is a measurement of the rate at which some work is done
 
